@@ -13,6 +13,15 @@ def list_drivers(conn):
     """
     print("Not written yet.")
 
+    query = """
+    SELECT * 
+    FROM drivers
+    """
+
+    rows = conn.execute(query).fetchall()
+
+    
+
 
 def driver_workload(conn):
     """Show how many orders each driver has delivered.
